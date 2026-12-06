@@ -8,7 +8,7 @@ Automatizo o trabalho manual que trava uma operação: coleta, limpeza, cruzamen
 
 | Projeto | O que resolve | Resultado na versão original |
 |---|---|---|
-| [**Monitor de Preços para Marketplaces**](https://github.com/WeyllerPereira/monitor-precos-marketplace) | Busca o menor preço concorrente, calcula a margem real e diz se dá para cobrir o preço ou se é preciso negociar comissão. | Canal saiu do recorde de R$ 298 mil para **R$ 998 mil** na Black Friday de 2022 |
+| [**Monitor de Preços para Marketplaces**](https://github.com/WeyllerPereira/monitor-precos-marketplace) | Busca o menor preço concorrente e a loja que o oferece, cruza com o custo de cada SKU e diz ao Compras o que vender, segurar ou liberar com prejuízo. | Canal saiu do recorde de R$ 298 mil para **R$ 998 mil** na Black Friday de 2022 |
 | [**Assistente de Análise de Vendas no Sheets**](https://github.com/WeyllerPereira/assistente-analise-vendas-sheets) | Limpa e cruza dezenas de milhares de vendas e redige a resposta ao cliente com IA, inclusive por comando de voz. | Análise diária de **5 horas para 30 minutos** |
 | [**Dashboard de Monitoria**](https://github.com/WeyllerPereira/dashboard-monitoria) | Mostra quais processos, equipes e atendentes concentram as dúvidas e sugere onde treinar. | Dúvidas da monitoria vistas por equipe, atendente e processo |
 
